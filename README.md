@@ -1,6 +1,6 @@
 # 🚀 Foxhole Bot – Complete Regiment Management
 
-[![Discord Invite](https://img.shields.io/badge/Discord-Invite%20Bot-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://your-link-here.com)
+[![Discord Invite](https://img.shields.io/badge/Discord-Invite%20Bot-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/oauth2/authorize?client_id=1510766308554444820&permissions=326686469200&scope=bot+applications.commands)
 
 > **The all-in-one Discord management bot built for Foxhole regiments, with its own web panel.**
 
