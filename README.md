@@ -28,20 +28,12 @@ Click a module to see what it does.
 <summary><b>🎫 Recruitment</b></summary>
 
 - Open or close recruitment with an announcement and buttons
-- Recruitment tickets for each applicant
+- Private ticket for each applicant
+- Diplomacy tickets for Warden and Colonial envoys
+- All recruitment and diplomacy tickets in the category of your choice
 - Accept / Reject applications
 - Automatic role for newcomers
-- Recruitment status visible in the web panel
-
-</details>
-
-<details>
-<summary><b>🎟️ Tickets</b></summary>
-
-- Ticket panel posted in the channel of your choice
-- Private ticket channels for member requests
-- Ticket manager role
-- Panel status (open / closed) and open ticket count in the web panel
+- Recruitment status and tickets visible in the web panel
 
 </details>
 
@@ -75,7 +67,7 @@ Click a module to see what it does.
 
 </details>
 
-> ⚠️ The Free plan includes usage limits (open tickets, active operations, stockpiles, history length).
+> ⚠️ The Free plan includes usage limits (open recruitment tickets, active operations, stockpiles, history length).
 
 ---
 
@@ -208,7 +200,7 @@ Manage your regiment from your browser, signed in with Discord.
 - 🧭 Setup assistant that guides you module by module until your server is ready
 - ⚙️ Configuration: channels, roles and module switches
 - 🗺️ War map and alert settings
-- 🎟️ Tickets and 🎫 recruitment status, with open / close buttons
+- 🎫 Recruitment status with an open / close button, and the list of recruitment and diplomacy tickets
 - 🔐 Permissions per role
 - 💳 Subscribe or manage your Premium plan
 
